@@ -42,11 +42,11 @@ A Java-based API automation framework using RestAssured, TestNG and Maven, featu
 
 [View Project](https://github.com/5372pamella/OpenWeatherMap-RestAssured)
 
-## 🎓 Certifications & Training
+## 🎓 Certifications & Education
 
 - ISTQB Certified Tester Foundation Level (CTFL)
+- Diploma in Analytical Chemistry – Mangosuthu University of Technology
 - Ndosi Automation Bootcamp – Playwright, TypeScript, Java, Selenium and API Testing
-- Diploma and Advanced Diploma in Analytical Chemistry
 
 ## 🌱 Currently Learning
 
